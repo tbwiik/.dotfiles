@@ -5,6 +5,7 @@ local options = {
     -- html = { "prettier" },
     python = { "ruff_fix", "ruff_format" },
     typescript = { "oxfmt" },
+    rust = { "rustfmt" },
   },
 
   format_on_save = {

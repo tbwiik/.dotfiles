@@ -19,6 +19,7 @@ brew "tree-sitter-cli"
 brew "marksman"
 brew "yaml-language-server"
 brew "vscode-langservers-extracted"
+brew "rust-analyzer"
 
 # Also used by Copilot CLI (copilot/lsp-config.json)
 brew "pyright"
@@ -27,6 +28,9 @@ brew "typescript"
 # Python
 brew "uv"
 brew "ruff"
+
+# Rust
+brew "rust"
 
 # C/C++
 brew "llvm"

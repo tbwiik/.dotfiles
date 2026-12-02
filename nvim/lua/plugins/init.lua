@@ -42,6 +42,7 @@ return {
         "json",
         "luadoc",
         "python",
+        "rust",
         "toml",
         "tsx",
         "typescript",
