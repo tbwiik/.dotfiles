@@ -1,0 +1,2 @@
+# Lock files Copilot CLI creates next to symlinked settings
+copilot/*.lock
