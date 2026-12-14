@@ -1,0 +1,37 @@
+{
+  "model": "claude-opus-5.5",
+  "sandbox": {
+    "enabled": false,
+    "sandboxMcpServers": true,
+    "sandboxLspServers": true,
+    "sandboxExtensions": true,
+    "allowBypass": true,
+    "auth": {
+      "git": true,
+      "gh": true
+    },
+    "allowDevToolAccess": true,
+    "addCurrentWorkingDirectory": true,
+    "userPolicy": {
+      "filesystem": {
+        "readwritePaths": [
+          "~/.local/share/uv/tools"
+        ],
+        "readonlyPaths": [
+          "~/.local/share/uv/python"
+        ],
+        "deniedPaths": [],
+        "enumeratePaths": []
+      },
+      "network": {
+        "allowOutbound": true,
+        "allowLocalNetwork": true,
+        "allowedHosts": [],
+        "blockedHosts": []
+      },
+      "seatbelt": {
+        "keychainAccess": false
+      }
+    }
+  }
+}
